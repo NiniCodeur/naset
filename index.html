@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Na Set Na Seleu - Restaurant Diététique</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <h1>Na Set Na Seleu</h1>
+            </div>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#accueil">Accueil</a></li>
+                    <li><a href="#a-propos">À Propos</a></li>
+                    <li><a href="#menu-jour">Menu du Jour</a></li>
+                    <li><a href="#catalogue">Catalogue</a></li>
+                    <li><a href="#boissons">Boissons</a></li>
+                    <li><a href="#desserts">Desserts</a></li>
+                    <li><a href="#commander">Commander</a></li>
+                    <li><a href="#temoignages">Témoignages</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="accueil">
+        <div class="hero-content">
+            <h2>Bienvenue à Na Set Na Seleu</h2>
+            <p>Des repas sains, équilibrés et savoureux adaptés à vos besoins santé. Découvrez une alimentation qui prend soin de vous.</p>
+            <a href="#catalogue" class="btn">Découvrir nos plats</a>
+        </div>
+    </section>
+
+    <!-- À propos -->
+    <section id="a-propos" class="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>À Propos de Nous</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Na Set Na Seleu, qui signifie "manger sainement" en wolof, est un restaurant diététique situé à Ouakam, Sénégal. Notre mission est de proposer des repas équilibrés et savoureux adaptés aux personnes atteintes de maladies chroniques (diabète, hypertension, surpoids) ainsi qu'à celles qui souhaitent simplement adopter une alimentation saine.</p>
+                    <p>Notre équipe de nutritionnistes et chefs cuisiniers travaille quotidiennement pour créer des plats qui respectent les besoins spécifiques de chacun, sans compromis sur le goût. Tous nos plats sont préparés avec des ingrédients frais et locaux, dans le respect des traditions culinaires sénégalaises.</p>
+                    <p>Chez Na Set Na Seleu, nous croyons qu'une alimentation saine est accessible à tous et devrait être un plaisir quotidien. Venez découvrir une nouvelle façon de prendre soin de votre santé tout vous régalant !</p>
+                </div>
+                <div class="about-image">
+                    <img src="https://www.franciscosegarra.com/wp-content/uploads/2022/03/restaurant-decoration.jpg" alt="Intérieur du restaurant">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu du jour -->
+    <section id="menu-jour" class="menu-jour">
+        <div class="container">
+            <div class="section-title">
+                <h2>Menu du Jour</h2>
+                <p id="date-menu"></p>
+            </div>
+            <div class="dishes">
+                <div class="dish">
+                    <div class="dish-image">
+                        <img src="https://claudiacabrini.com/wp-content/uploads/2020/03/3ca87af09af4a4493395990e45cc240c-2-e1583934719479.jpg?w=723" alt="Thiébou dieune light">
+                    </div>
+                    <div class="dish-info">
+                        <h3 class="dish-title">Repas: Thiébou dieune light</h3>
+                        <p class="dish-description">Notre version allégée du plat national, avec du riz complet, du poisson grillé et des légumes de saison. Faible index glycémique.</p>
+                        <p><strong>Ingrédients:</strong> Riz complet, thiof, carottes, chou, aubergine, gombo, manioc</p>
+                        <div class="dish-meta">
+                            <span class="dish-price">3 500 FCFA</span>
+                            <span class="dish-calories">420 kcal</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="dish">
+                    <div class="dish-image">
+                        <img src="https://th.bing.com/th/id/R.dbcd14d205b9b2447db0414781f91879?rik=Z2VLWV%2bbgqcfHg&pid=ImgRaw&r=0" alt="Burger Végétarien Light">
+                    </div>
+                    <div class="dish-info">
+                        <h3 class="dish-title">Diner: Burger Végétarien Light</h3>
+                        <p class="dish-description">Un délicieux burger végétarien avec un pain complet, une galette de légumes et une sauce légère. Accompagné d'une salade fraîche.</p>
+                        <p><strong>Ingrédients:</strong> Pain complet, galette de légumes (lentilles, carottes), laitue, tomate, oignon, sauce au yaourt</p>
+                        <div class="dish-meta">
+                            <span class="dish-price">3 000 FCFA</span>
+                            <span class="dish-calories">350 kcal</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Catalogue -->
+    <section id="catalogue" class="catalogue">
+        <div class="container">
+            <div class="section-title">
+                <h2>Notre Catalogue</h2>
+            </div>
+            <div class="categories">
+                <button class="category-btn active" data-category="all">Tous</button>
+                <button class="category-btn" data-category="repas">Repas</button>
+                <button class="category-btn" data-category="diner">Diner</button>
+                <button class="category-btn" data-category="diabete">Diabète</button>
+                <button class="category-btn" data-category="hypertension">Hypertension</button>
+                <button class="category-btn" data-category="minceur">Minceur</button>
+                <button class="category-btn" data-category="equilibre">Équilibré</button>
+            </div>
+            <div class="dishes">
+                <!-- Plat 1 - Repas -->
+                <div class="dish" data-category="repas diabete equilibre">
+                    <div class="dish-image">
+                        <img src="https://claudiacabrini.com/wp-content/uploads/2020/03/3ca87af09af4a4493395990e45cc240c-2-e1583934719479.jpg?w=723" alt="Thiébou dieune light">
+                    </div>
+                    <div class="dish-info">
+                        <h3 class="dish-title">Thiébou dieune light</h3>
+                        <p class="dish-description">Notre version allégée du plat national, avec du riz complet, du poisson grillé et des légumes de saison. Faible index glycémique.</p>
+                        <p><strong>Ingrédients:</strong> Riz complet, thiof, carottes, chou, aubergine, gombo, manioc</p>
+                        <div class="dish-meta">
+                            <span class="dish-price">3 500 FCFA</span>
+                            <span class="dish-calories">420 kcal</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Plat 2 - Repas -->
+                <div class="dish" data-category="repas hypertension equilibre">
+                    <div class="dish-image">
+                        <img src="https://lesgourmandisesdekarelle.com/wp-content/uploads/2016/08/Yassa-21-1024x683.jpg" alt="Yassa poulet sans sel">
+                    </div>
+                    <div class="dish-info">
+                        <h3 class="dish-title">Yassa poulet sans sel</h3>
+                        <p class="dish-description">Poulet mariné au citron et aux oignons avec très peu de sel. Préparé avec des épices aromatiques pour compenser.</p>
+                        <p><strong>Ingrédients:</strong> Poulet fermier, oignons, citron, moutarde, poivre, ail</p>
+                        <div class="dish-meta">
+                            <span class="dish-price">3 200 FCFA</span>
+                            <span class="dish-calories">380 kcal</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Plat 3 - Repas -->
+                <div class="dish" data-category="repas minceur diabete">
+                    <div class="dish-image">
+                        <img src="https://img.freepik.com/photos-gratuite/salade-thon-tomates-pomme-terre-oignon_2829-10301.jpg" alt="Salade Niakhat">
+                    </div>
+                    <div class="dish-info">
+                        <h3 class="dish-title">Salade Niakhat</h3>
+                        <p class="dish-description">Salade complète à base de légumes locaux, avec une vinaigrette légère au bissap. Riche en fibres et vitamines.</p>
+                        <p><strong>Ingrédients:</strong> Laitue, tomate, concombre, carotte, chou, avocat, oignon, vinaigrette bissap</p>
+                        <div class="dish-meta">
+                            <span class="dish-price">2 500 FCFA</span>
+                            <span class="dish-calories">280 kcal</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Plat 4 - Repas -->
+                <div class="dish" data-category="repas hypertension minceur">
+                    <div class="dish-image">
+                        <img src="https://res.cloudinary.com/hv9ssmzrz/image/fetch/c_fill,f_auto,h_387,q_auto,w_650/https://s3-eu-west-1.amazonaws.com/images-ca-1-0-1-eu/tag_photos/original/3514/mafe-AdobeStock_49690938.jpeg" alt="Mafé light">
+                    </div>
+                    <div class="dish-info">
+                        <h3 class="dish-title">Mafé light</h3>
+                        <p class="dish-description">Notre version allégée du mafé traditionnel, avec une sauce à la patate douce et viande maigre. Sans sel ajouté.</p>
+                        <p><strong>Ingrédients:</strong> Boeuf maigre, patate douce, tomate, oignon, arachide moulue, épices</p>
+                        <div class="dish-meta">
+                            <span class="dish-price">3 000 FCFA</span>
+                            <span class="dish-calories">400 kcal</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Plat 5 - Diner : Sandwich Poulet Grillé -->
+                <div class="dish" data-category="diner minceur equilibre">
+                    <div class="dish-image">
+                        <img src="https://food.konbini.com/files/2020/05/pouletcrudite-popbar.jpg" alt="Sandwich Poulet Grillé">
+                    </div>
+                    <div class="dish-info">
+                        <h3 class="dish-title">Sandwich Poulet Grillé</h3>
+                        <p class="dish-description">Sandwich équilibré avec du poulet grillé, des crudités fraîches et une légère touche de sauce yaourt dans un pain complet.</p>
+                        <p><strong>Ingrédients:</strong> Pain complet, blanc de poulet grillé, laitue, tomate, concombre, sauce yaourt aux herbes</p>
+                        <div class="dish-meta">
+                            <span class="dish-price">2 800 FCFA</span>
+                            <span class="dish-calories">300 kcal</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Plat 6 - Diner : Tacos Végétarien -->
+                <div class="dish" data-category="diner diabete equilibre">
+                    <div class="dish-image">
+                        <img src="https://thfvnext.bing.com/th/id/OIP.30T5_JfCdArz--OejuPj4gHaJ3?r=0&o=7&cb=thfvnextrm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Tacos Végétarien">
+                    </div>
+                    <div class="dish-info">
+                        <h3 class="dish-title">Tacos Végétarien</h3>
+                        <p class="dish-description">Deux tacos à base de tortillas de maïs, garnis de haricots noirs, maïs, avocat, poivrons et une salsa fraîche maison.</p>
+                        <p><strong>Ingrédients:</strong> Tortillas de maïs, haricots noirs, maïs, avocat, poivrons, oignon rouge, coriandre, salsa tomate</p>
+                        <div class="dish-meta">
+                            <span class="dish-price">3 200 FCFA</span>
+                            <span class="dish-calories">380 kcal</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Plat 7 - Diner : Pizza Légumes Minceur -->
+                <div class="dish" data-category="diner minceur hypertension">
+                    <div class="dish-image">
+                        <img src="https://th.bing.com/th/id/R.5b1679b8ecc55d404cac9cfa2e1a6b07?rik=L5kgwlpnOKvPxw&riu=http%3a%2f%2fcdn.pratico-pratiques.com%2fapp%2fuploads%2fsites%2f2%2f2018%2f08%2f27223719%2fpizza-aux-legumes-grilles.jpeg&ehk=8f0kaklEtsIMXD%2b5sxO%2b0Hg1CrP6a%2bkpSdDfB5QkN7E%3d&risl=&pid=ImgRaw&r=0" alt="Pizza Légumes Minceur">
+                    </div>
+                    <div class="dish-info">
+                        <h3 class="dish-title">Pizza Légumes Minceur</h3>
+                        <p class="dish-description">Pizza à pâte fine à base de farine complète, garnie de légumes frais (brocoli, courgette, champignon) et mozzarella légère.</p>
+                        <p><strong>Ingrédients:</strong> Pâte complète, sauce tomate maison, brocoli, courgette, champignons, poivrons, mozzarella faible en gras</p>
+                        <div class="dish-meta">
+                            <span class="dish-price">3 800 FCFA</span>
+                            <span class="dish-calories">450 kcal</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Plat 8 - Diner : Burger de Thon Sain -->
+                <div class="dish" data-category="diner hypertension equilibre">
+                    <div class="dish-image">
+                        <img src="https://i0.wp.com/wsdfitness.com/wp-content/uploads/2020/06/9B55241C-38B5-4192-A182-F872BF64AB7E_1_201_a.jpeg?resize=1024%2C914&ssl=1" alt="Burger de Thon Sain">
+                    </div>
+                    <div class="dish-info">
+                        <h3 class="dish-title">Burger de Thon Sain</h3>
+                        <p class="dish-description">Burger avec une galette de thon frais, des légumes croquants et une sauce légère au citron. Servi avec des frites de patate douce au four.</p>
+                        <p><strong>Ingrédients:</strong> Pain complet, galette de thon, laitue, oignon rouge, tomate, cornichon, sauce au citron et aneth, frites de patate douce</p>
+                        <div class="dish-meta">
+                            <span class="dish-price">3 500 FCFA</span>
+                            <span class="dish-calories">400 kcal</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Boissons -->
+    <section id="boissons" class="boissons">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nos Boissons</h2>
+            </div>
+            <div class="categories">
+                <button class="category-btn active" data-category="all-boissons">Toutes</button>
+                <button class="category-btn" data-category="jus-naturels">Jus naturels</button>
+                <button class="category-btn" data-category="sodas">Sodas</button>
+                <button class="category-btn" data-category="eaux">Eaux</button>
+            </div>
+            <div class="dishes">
+                <!-- Boisson 1 -->
+                <div class="dish" data-category="jus-naturels">
+                    <div class="dish-image">
+                        <img src="https://th.bing.com/th/id/R.93ba0cdadf76e91fb16b8e1fe99326c2?rik=gtVrRhwdNVJhJg&pid=ImgRaw&r=0" alt="Bissap">
+                    </div>
+                    <div class="dish-info">
+                        <h3 class="dish-title">Bissap</h3>
+                        <p class="dish-description">Jus d'hibiscus naturel, riche en vitamine C. Disponible avec ou sans sucre, avec ou sans gaz.</p>
+                        <p><strong>Options:</strong> Sucre/Sans sucre, Gaz/Sans gaz</p>
+                        <div class="dish-meta">
+                            <span class="dish-price">1 000 FCFA</span>
+                            <span class="dish-calories">50 kcal (sans sucre)</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Boisson 2 -->
+                <div class="dish" data-category="jus-naturels">
+                    <div class="dish-image">
+                        <img src="https://tse2.mm.bing.net/th/id/OIP.PPJj1fVdGn23pGylNOVKTwHaGa?r=0&cb=thfvnext&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Bouye">
+                    </div>
+                    <div class="dish-info">
+                        <h3 class="dish-title">Bouye</h3>
+                        <p class="dish-description">Jus de fruit du baobab, naturellement riche en vitamines et antioxydants. Disponible avec ou sans sucre.</p>
+                        <p><strong>Options:</strong> Sucre/Sans sucre</p>
+                        <div class="dish-meta">
+                            <span class="dish-price">1 000 FCFA</span>
+                            <span class="dish-calories">60 kcal (sans sucre)</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Boisson 3 -->
+                <div class="dish" data-category="jus-naturels">
+                    <div class="dish-image">
+                        <img src="https://img.cuisineaz.com/400x400/2018/11/19/i144286-jus-de-mangue.jpeg" alt="Jus de mangue">
+                    </div>
+                    <div class="dish-info">
+                        <h3 class="dish-title">Jus de mangue</h3>
+                        <p class="dish-description">Jus de mangue fraîche pressée, sans additifs. Disponible avec ou sans sucre.</p>
+                        <p><strong>Options:</strong> Sucre/Sans sucre</p>
+                        <div class="dish-meta">
+                            <span class="dish-price">1 000 FCFA</span>
+                            <span class="dish-calories">70 kcal (sans sucre)</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Boisson 4 -->
+                <div class="dish" data-category="sodas">
+                    <div class="dish-image">
+                        <img src="https://market-express.net/42-large_default/jus-coca-cola-en-boite-33-cl.jpg" alt="Coca-Cola">
+                    </div>
+                    <div class="dish-info">
+                        <h3 class="dish-title">Coca-Cola</h3>
+                        <p class="dish-description">Boisson gazeuse. Disponible en version normale ou light sans sucre.</p>
+                        <p><strong>Options:</strong> Normal/Light</p>
+                        <div class="dish-meta">
+                            <span class="dish-price">500 FCFA</span>
+                            <span class="dish-calories">140 kcal (normal)</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Boisson 5 -->
+                <div class="dish" data-category="sodas">
+                    <div class="dish-image">
+                        <img src="https://fujishi-sushi.com/wp-content/uploads/2021/11/fanta-orange.jpg" alt="Fanta">
+                    </div>
+                    <div class="dish-info">
+                        <h3 class="dish-title">Fanta</h3>
+                        <p class="dish-description">Boisson gazeuse à l'orange. Disponible en version normale ou light sans sucre.</p>
+                        <p><strong>Options:</strong> Normal/Light</p>
+                        <div class="dish-meta">
+                            <span class="dish-price">500 FCFA</span>
+                            <span class="dish-calories">130 kcal (normal)</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Boisson 6 -->
+                <div class="dish" data-category="eaux">
+                    <div class="dish-image">
+                        <img src="Bell_O.jpg" alt="Eau minérale">
+                    </div>
+                    <div class="dish-info">
+                        <h3 class="dish-title">Eau minérale Bell'O</h3>
+                        <p class="dish-description">Eau minérale naturelle plate ou gazeuse, en bouteille de 50cl.</p>
+                        <p><strong>Options:</strong> Plate/Gazeuse</p>
+                        <div class="dish-meta">
+                            <span class="dish-price">500 FCFA</span>
+                            <span class="dish-calories">0 kcal</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Desserts -->
+    <section id="desserts" class="desserts">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nos Desserts</h2>
+            </div>
+            <div class="categories">
+                <button class="category-btn active" data-category="all-desserts">Tous</button>
+                <button class="category-btn" data-category="glaces">Glaces</button>
+                <button class="category-btn" data-category="patisseries">Pâtisseries</button>
+                <button class="category-btn" data-category="fruits">Fruits</button>
+            </div>
+            <div class="dishes">
+                <!-- Dessert 1 -->
+                <div class="dish" data-category="glaces">
+                    <div class="dish-image">
+                        <img src="https://1.bp.blogspot.com/-eyfGHSS5y40/XUBSsLyM1YI/AAAAAAAAYI4/vGLRhftXs4c-8B0NArXYABOlyCUM24DkwCLcBGAs/w600-h800/n78591glacefruitsrougescompletementgivree-petitbecgourmandaudreyjubault20182.jpg" alt="Glace aux Fruits Rouges">
+                    </div>
+                    <div class="dish-info">
+                        <h3 class="dish-title">Glace aux Fruits Rouges Light</h3>
+                        <p class="dish-description">Glace onctueuse aux fruits rouges frais, faible en sucre et en matières grasses. Idéale pour une touche de fraîcheur légère.</p>
+                        <p><strong>Ingrédients:</strong> Fruits rouges, édulcorant naturel, lait écrémé, gélifiant végétal</p>
+                        <div class="dish-meta">
+                            <span class="dish-price">1 500 FCFA</span>
+                            <span class="dish-calories">120 kcal</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Dessert 2 -->
+                <div class="dish" data-category="patisseries">
+                    <div class="dish-image">
+                        <img src="https://www.rouses.com/wp-content/uploads/2018/03/Tiramisu-585178794.jpg" alt="Tiramisu Léger">
+                    </div>
+                    <div class="dish-info">
+                        <h3 class="dish-title">Tiramisu Léger</h3>
+                        <p class="dish-description">Notre version allégée du tiramisu classique, avec du fromage blanc 0% et des biscuits sans sucre imbibés de café.</p>
+                        <p><strong>Ingrédients:</strong> Fromage blanc 0%, café, biscuits sans sucre, cacao maigre, édulcorant naturel</p>
+                        <div class="dish-meta">
+                            <span class="dish-price">2 000 FCFA</span>
+                            <span class="dish-calories">180 kcal</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Dessert 3 -->
+                <div class="dish" data-category="fruits">
+                    <div class="dish-image">
+                        <img src="https://thumbs.dreamstime.com/z/salade-de-fruits-exotique-42047425.jpg" alt="Salade de Fruits Exotiques">
+                    </div>
+                    <div class="dish-info">
+                        <h3 class="dish-title">Salade de Fruits Exotiques</h3>
+                        <p class="dish-description">Mélange rafraîchissant de fruits frais de saison, sans sucre ajouté. Une option saine et légère pour finir le repas.</p>
+                        <p><strong>Ingrédients:</strong> Mangue, ananas, papaye, orange, banane, menthe fraîche</p>
+                        <div class="dish-meta">
+                            <span class="dish-price">1 200 FCFA</span>
+                            <span class="dish-calories">100 kcal</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Commander -->
+    <section id="commander" class="commander">
+        <div class="container">
+            <div class="section-title">
+                <h2>Commander en Ligne</h2>
+            </div>
+            <div class="order-form">
+                <h3>Veuillez sélectionner vos plats et renseigner vos informations</h3>
+                <form id="order-form">
+                    <div class="form-group">
+                        <label for="plat">Sélectionnez votre plat (Repas ou Diner)</label>
+                        <select id="plat" required>
+                            <option value="">Choisissez un plat</option>
+                            <optgroup label="Repas">
+                                <option value="Thiébou dieune light">Thiébou dieune light - 3 500 FCFA</option>
+                                <option value="Yassa poulet sans sel">Yassa poulet sans sel - 3 200 FCFA</option>
+                                <option value="Salade Niakhat">Salade Niakhat - 2 500 FCFA</option>
+                                <option value="Mafé light">Mafé light - 3 000 FCFA</option>
+                                <option value="Soupe Kandia">Soupe Kandia - 2 800 FCFA</option>
+                                <option value="Bowl Sénégalais">Bowl Sénégalais - 3 500 FCFA</option>
+                                <option value="Pastels diététiques">Pastels diététiques - 2 000 FCFA</option>
+                                <option value="Poisson braisé aux herbes">Poisson braisé aux herbes - 3 800 FCFA</option>
+                                <option value="Riz au poisson light">Riz au poisson light - 3 200 FCFA</option>
+                                <option value="Soupe de légumes">Soupe de légumes - 2 200 FCFA</option>
+                            </optgroup>
+                            <optgroup label="Diner">
+                                <option value="Sandwich Poulet Grillé">Sandwich Poulet Grillé - 2 800 FCFA</option>
+                                <option value="Tacos Végétarien">Tacos Végétarien - 3 200 FCFA</option>
+                                <option value="Pizza Légumes Minceur">Pizza Légumes Minceur - 3 800 FCFA</option>
+                                <option value="Burger de Thon Sain">Burger de Thon Sain - 3 500 FCFA</option>
+                            </optgroup>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="boisson">Sélectionnez une boisson (optionnel)</label>
+                        <select id="boisson">
+                            <option value="">Choisissez une boisson</option>
+                            <option value="Bissap">Bissap - 1 000 FCFA</option>
+                            <option value="Bouye">Bouye - 1 000 FCFA</option>
+                            <option value="Jus de mangue">Jus de mangue - 1 000 FCFA</option>
+                            <option value="Coca-Cola">Coca-Cola - 500 FCFA</option>
+                            <option value="Fanta">Fanta - 500 FCFA</option>
+                            <option value="Eau minérale">Eau minérale - 500 FCFA</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="dessert">Sélectionnez un dessert (optionnel)</label>
+                        <select id="dessert">
+                            <option value="">Choisissez un dessert</option>
+                            <option value="Glace aux Fruits Rouges Light">Glace aux Fruits Rouges Light - 1 500 FCFA</option>
+                            <option value="Tiramisu Léger">Tiramisu Léger - 2 000 FCFA</option>
+                            <option value="Salade de Fruits Exotiques">Salade de Fruits Exotiques - 1 200 FCFA</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="quantite">Quantité</label>
+                        <input type="number" id="quantite" min="1" value="1" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Choisissez votre livreur</label>
+                        <div class="delivery-options">
+                            <div class="delivery-option" data-value="Dial Livraison">
+                                <i class="fas fa-motorcycle"></i>
+                                <h4>Dial Livraison</h4>
+                                <p>2 500 FCFA</p>
+                            </div>
+                            
+                            <div class="delivery-option" data-value="Wineewi Livraison">
+                                <i class="fas fa-motorcycle"></i>
+                                <h4>Wineewi Livraison</h4>
+                                <p>2 500 FCFA</p>
+                            </div>
+                        </div>
+                        <input type="hidden" id="livreur" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="nom">Nom complet</label>
+                        <input type="text" id="nom" placeholder="Ex: Awa Diop" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="adresse">Adresse de livraison</label>
+                        <input type="text" id="adresse" placeholder="Ex: Rue 10, Ouakam" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="telephone">Numéro de téléphone</label>
+                        <input type="tel" id="telephone" placeholder="Ex: 77 123 45 67" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="instructions">Instructions spéciales (optionnel)</label>
+                        <textarea id="instructions" placeholder="Ex: Sonner à l'interphone"></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="instructions">Instructions spéciales (optionnel)</label>
+                        <textarea id="instructions" rows="3" placeholder="Allergies, préférences..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn">Commander via WhatsApp</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Témoignages -->
+    <section id="temoignages" class="testimonials-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Témoignages</h2>
+            </div>
+            <div class="testimonials">
+                <!-- Témoignage 1 -->
+                <div class="testimonial">
+                    <div class="testimonial-text">
+                        <p>En tant que diabétique, trouver des plats savoureux et adaptés était un vrai défi. Na Set Na Seleu a changé ma vie ! Leurs plats sont délicieux et mes niveaux de glycémie sont stables.</p>
+                    </div>
+                    <div class="testimonial-author">
+                         
+                        <div class="author-info">
+                            <h4>Aïda Diagne</h4>
+                            <p>Client diabétique</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Témoignage 2 -->
+                <div class="testimonial">
+                    <div class="testimonial-text">
+                        <p>J'ai perdu 8kg en 3 mois sans frustration grâce aux plats équilibrés de Na Set Na Seleu. Leurs versions light de nos plats traditionnels sont incroyables !</p>
+                    </div>
+                    <div class="testimonial-author">
+                       
+                        <div class="author-info">
+                            <h4>Mamadou Ndiaye</h4>
+                            <p>Perte de poids</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Témoignage 3 -->
+                <div class="testimonial">
+                    <div class="testimonial-text">
+                        <p>Mon médecin m'a recommandé un régime sans sel à cause de mon hypertension. Les plats de Na Set Na Seleu sont savoureux même sans sel, et ma tension s'est nettement améliorée.</p>
+                    </div>
+                    <div class="testimonial-author">
+                         
+                        <div class="author-info">
+                            <h4>Sokhna Fall</h4>
+                            <p>Client hypertendu</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contact</h2>
+            </div>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>Adresse</h3>
+                    <p>Rue de la Corniche, Ouakam<br>Dakar, Sénégal</p>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <h3>Téléphone</h3>
+                    <p>+221 33 804 14 64</p>
+                    <p>+221 78 477 49 83</p>
+                    <p>+221 77 830 94 21</p>
+                    <p>+221 77 825 49 39</p>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <h3>Email</h3>
+                    <p>contact@nasetnaseleu.sn</p>
+                    <p>commandes@nasetnaseleu.sn</p>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-clock"></i>
+                    <h3>Horaires</h3>
+                    <p>Lun-Ven: 10h-01h</p>
+                    <p>Sam-Dim: 12h-02h</p>
+                </div>
+            </div>
+            <div class="map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3859.227618416766!2d-17.47682392504822!3d14.72135108574928!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xec1728f6c5beb13%3A0x8853415c2c5c2c5!2sOuakam%2C%20Dakar%2C%20S%C3%A9n%C3%A9gal!5e0!3m2!1sfr!2sfr!4v1684325678901!5m2!1sfr!2sfr" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Na Set Na Seleu</h3>
+                    <p>Votre restaurant diététique à Ouakam, proposant des plats sains et savoureux adaptés à vos besoins santé.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Liens Rapides</h3>
+                    <a href="#accueil">Accueil</a>
+                    <a href="#a-propos">À Propos</a>
+                    <a href="#menu-jour">Menu du Jour</a>
+                    <a href="#catalogue">Catalogue</a>
+                    <a href="#boissons">Boissons</a>
+                    <a href="#commander">Commander</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-column">
+                    <h3>Catégories</h3>
+                    <a href="#">Plats pour diabétiques</a>
+                    <a href="#">Plats sans sel</a>
+                    <a href="#">Plats minceur</a>
+                    <a href="#">Repas équilibrés</a>
+                    <a href="#">Plats traditionnels light</a>
+                </div>
+                <div class="footer-column">
+                    <h3>Newsletter</h3>
+                    <p>Abonnez-vous pour recevoir nos nouveautés et offres spéciales</p>
+                    <form>
+                        <input type="email" placeholder="Votre email" required style="width: 100%; padding: 10px; margin-bottom: 10px; border: none; border-radius: 5px;">
+                        <button type="submit" class="btn" style="width: 100%; background-color: var(--orange); border: none; cursor: pointer;">S'abonner</button>
+                    </form>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Na Set Na Seleu - Tous droits réservés</p>
+
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
